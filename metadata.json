@@ -1,0 +1,7 @@
+{
+  "name": "VisionTrack AI - Advanced Face Attendance System",
+  "description": "A comprehensive face recognition attendance system featuring real-time detection, liveness checks, and advanced analytics powered by Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
